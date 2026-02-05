@@ -1,0 +1,11 @@
+{
+  "name": "dev-workflow",
+  "version": "1.0.0",
+  "description": "AI駆動開発の完全ワークフロー：タスク計画→レビュー→実装→テストを自動実行",
+  "author": "Agentic Dev Tools Contributors",
+  "license": "MIT",
+  "triggers": [
+    "/dev-workflow"
+  ],
+  "instructions": "instructions.md"
+}

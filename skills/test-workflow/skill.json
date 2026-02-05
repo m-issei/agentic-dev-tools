@@ -1,0 +1,11 @@
+{
+  "name": "test-workflow",
+  "version": "1.0.0",
+  "description": "テスト実行と修正を実行（ステップ10-12）：テスト実行→失敗修正→再テスト",
+  "author": "Agentic Dev Tools Contributors",
+  "license": "MIT",
+  "triggers": [
+    "/test-workflow"
+  ],
+  "instructions": "instructions.md"
+}

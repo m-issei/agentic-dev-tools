@@ -1,0 +1,11 @@
+{
+  "name": "implement",
+  "version": "1.0.0",
+  "description": "実装とコードレビューを実行（ステップ6-9）：タスクリストに従った実装→レビュー→修正",
+  "author": "Agentic Dev Tools Contributors",
+  "license": "MIT",
+  "triggers": [
+    "/implement"
+  ],
+  "instructions": "instructions.md"
+}

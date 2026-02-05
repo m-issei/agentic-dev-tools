@@ -1,0 +1,11 @@
+{
+  "name": "task-plan",
+  "version": "1.0.0",
+  "description": "タスク計画とレビューを実行（ステップ1-5）：コード分析→タスクリスト作成→レビュー→修正",
+  "author": "Agentic Dev Tools Contributors",
+  "license": "MIT",
+  "triggers": [
+    "/task-plan"
+  ],
+  "instructions": "instructions.md"
+}

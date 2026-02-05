@@ -1,0 +1,11 @@
+{
+  "name": "dev-workflow-auto",
+  "version": "1.0.0",
+  "description": "完全自動ワークフロー：タスク計画→実装→テストを完全自動で実行（中間報告最小限）",
+  "author": "Agentic Dev Tools Contributors",
+  "license": "MIT",
+  "triggers": [
+    "/dev-auto"
+  ],
+  "instructions": "instructions.md"
+}
