@@ -139,9 +139,16 @@ agentic-dev-tools/
 
 プロジェクトルートに以下のファイルを配置してください：
 
-- `docs/coding-rules.md` - コーディング規約
-- `docs/review-checklist.md` - レビューチェックリスト
+### 必須ファイル
+- `docs/coding-rules.md` - コーディング規約（テンプレート: `templates/coding-rules.md`）
+- `docs/review-checklist.md` - レビューチェックリスト（テンプレート: `templates/review-checklist.md`）
 - `.tasks/` - タスクリスト保存ディレクトリ（自動作成されます）
+
+### オプションファイル（推奨）
+- `SYSTEM-SPEC.md` または `docs/system-spec.md` - システム全体仕様書（テンプレート: `templates/system-spec.md`）
+  - **効果**: 新機能追加時に既存システムとの整合性を自動的に考慮
+  - **読み込みタイミング**: 新機能追加、データモデル変更、API変更時のみ（条件付き読み込み）
+  - **詳細**: [システム仕様書の使い方ガイド](docs/how-to-use-system-spec.md) を参照
 
 ## カスタマイズ
 
